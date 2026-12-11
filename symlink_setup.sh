@@ -26,4 +26,4 @@ echo "Icon pack applied! Reboot to apply!"
 
 #Noctalia customization settings
 cp "$PWD/hyprland/noctalia-config.toml" "$HOME/.config/noctalia/"
-echo "Noctalia configuration has been moved!  Make sure to update every time you modify stuff!"
+echo "Noctalia configuration has been moved!  Make sure to update every time you modify the config!"
