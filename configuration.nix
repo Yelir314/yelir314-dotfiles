@@ -13,8 +13,10 @@
       ./nixos/greeter.nix
       ./nixos/pipewire.nix
       ./nixos/graphics.nix
-      
-      #./nixos/steam.nix -- uncomment this when on actual system
+      ./nixos/packages.nix
+
+      #Uncomment this when on actual system and have steam uncommented in packages.nix
+      #./nixos/steam.nix 
     ];
 
   # Use the systemd-boot EFI boot loader.
@@ -63,30 +65,9 @@
   # Allow unfree packages
   nixpkgs.config.allowUnfree = true;
 
-  # List packages installed in system profile.
-  # You can use https://search.nixos.org/ to find more packages (and options).
-   environment.systemPackages = with pkgs; [
-     
-     #System configuration
-     hyprland
-     kitty
-     noctalia
-     greetd
-
-     #Version control
-     git
-     
-     #General software
-     firefox
-     vscodium
-    # steam
-   ];
    hardware.bluetooth.enable = true;
    
-   programs.noctalia.enable = true;
-   programs.git.enable = true;
-   programs.firefox.enable = true;
-
+   
   # Some programs need SUID wrappers, can be configured further or are
   # started in user sessions
   # programs.mtr.enable = true;

@@ -1,0 +1,28 @@
+{config, pkgs, ...}:
+
+{
+    environment.systemPackages = with pkgs; [
+     
+     #System configuration
+     hyprland
+     kitty
+     noctalia
+     greetd
+
+     #Version control
+     git
+     
+     #General software
+     firefox
+     vscodium
+    # steam
+    # heroic
+   ];
+
+   programs = {
+    noctalia.enable = true;
+    git.enable = true;
+    firefox.enable = true;
+   };
+
+}

@@ -242,6 +242,12 @@ hl.bind(mainMod .. " + B", hl.dsp.exec_cmd("firefox"))
 
 -- Text editor: VSCodium
 hl.bind(mainMod .. " + T", hl.dsp.exec_cmd("codium"))
+
+-- Gaming: Steam & Heroic
+hl.bind(mainMod .. " + G", hl.dsp.exec_cmd("steam"))
+hl.bind(mainMod .. "+" .. shift .. " + G", hl.dsp.exec_cmd("heroic"))
+
+
 -- Move focus with mainMod + arrow keys
 hl.bind(mainMod .. " + left",  hl.dsp.focus({ direction = "left" }))
 hl.bind(mainMod .. " + right", hl.dsp.focus({ direction = "right" }))

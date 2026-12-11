@@ -5,18 +5,22 @@
 #nixos path
 nixos_path="/etc/nixos"
 
-#.config path
-config_hypr="$HOME/.config/hypr"
+if ((EUID != 0)); then
+    echo "Must start script with root privileges"
+    exit 1
+fi
 
-#Create symlinks
 
 ln -sf "$PWD/configuration.nix" "$nixos_path/configuration.nix" #Config symlink
 echo "Symlink to configuration.nix has been successfully created!"
 
-ln -sf "$PWD/hyprland/hyprland.lua" "$config_hypr/hyprland.lua" #Hyprland config
-echo "Symlink to hyprland.lua has been successfully created!"
+chmod 777 "symlink_setup.sh"
 
-ln -sf "$PWD/hyprland/noctalia.lua" "$config_hypr/noctalia.lua" #Color sheet
-echo "Symlink to noctalia color sheet has been successfully created!" 
+echo "Run the symlink_setup.sh setup script after this to set defaults!"
+
+nixos-rebuild switch
+
+
+
 
 
