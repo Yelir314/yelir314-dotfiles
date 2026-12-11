@@ -6,7 +6,7 @@
 nixos_path="/etc/nixos"
 
 if ((EUID != 0)); then
-    echo "Must start script with root privileges"
+    echo "Start this script as root!"
     exit 1
 fi
 
