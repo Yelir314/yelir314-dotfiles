@@ -78,13 +78,14 @@
     # steam
    ];
    hardware.graphics.enable = true;
+   hardware.bluetooth.enable = true;
    
    programs.noctalia.enable = true;
    programs.git.enable = true;
    programs.firefox.enable = true;
   # programs.steam.enable = true;   
   # Some programs need SUID wrappers, can be configured further or are
-  # started in user sessions.
+  # started in user sessions
   # programs.mtr.enable = true;
   # programs.gnupg.agent = {
   #   enable = true;
