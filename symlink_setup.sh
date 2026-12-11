@@ -6,6 +6,11 @@ config_hypr="$HOME/.config/hypr"
 #Hyprland path
 hypr_path="$PWD/hyprland"
 
+if ((EUID == 0)); then
+    echo "Start this script as a regular user!"
+    exit 1
+fi
+
 #Hyprland config
 ln -sf "$hypr_path/hyprland.lua" "$config_hypr/hyprland.lua"
 echo "Symlink to hyprland.lua has been successfully created!"
