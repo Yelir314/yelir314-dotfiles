@@ -62,7 +62,10 @@ end)
 -------------------------------
 
 -- See https://wiki.hypr.land/configuring/core/environment-variables/
+hl.env("HYPRCURSOR_THEME", "Nordzy-hyprcursors")
 hl.env("HYPRCURSOR_SIZE", "24")
+
+
 
 
 -----------------------
