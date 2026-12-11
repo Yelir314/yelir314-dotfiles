@@ -14,7 +14,7 @@ fi
 ln -sf "$PWD/configuration.nix" "$nixos_path/configuration.nix" #Config symlink
 echo "Symlink to configuration.nix has been successfully created!"
 
-chmod 777 "symlink_setup.sh"
+chmod 777 "post_setup.sh"
 
 echo "Run the symlink_setup.sh setup script after this to set defaults!"
 
