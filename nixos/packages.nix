@@ -5,7 +5,7 @@
      
      #System configuration
      hyprland
-     kitty
+     ghostty
      noctalia
      greetd
 

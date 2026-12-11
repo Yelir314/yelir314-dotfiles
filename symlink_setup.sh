@@ -15,5 +15,4 @@ echo "Symlink to noctalia color sheet has been successfully created!"
 #Hyprland icons
 mkdir "$HOME/.local/share/icons"
 tar -zxvf "$hypr_path/Nordzy-hyprcursors.tar.gz" -C "$HOME/.local/share/icons"
-
 echo "Icon pack applied! Reboot to apply!"
