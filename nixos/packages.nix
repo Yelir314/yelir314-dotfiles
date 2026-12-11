@@ -8,6 +8,8 @@
      ghostty
      noctalia
      greetd
+     thunar
+     rofi
 
      #Version control
      git
@@ -23,6 +25,12 @@
     noctalia.enable = true;
     git.enable = true;
     firefox.enable = true;
+    
+    thunar.enable = true;
+    thunar.plugins = with pkgs; [
+        thunar-volman
+
+    ];
    };
 
 }
