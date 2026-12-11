@@ -10,6 +10,7 @@
        /etc/nixos/hardware-configuration.nix
       ./hyprland/hyprland.nix
       ./greeter.nix
+      ./pipewire.nix
     ];
 
   # Use the systemd-boot EFI boot loader.
@@ -73,6 +74,7 @@
      
      #General software
      firefox
+     vscodium
     # steam
    ];
    hardware.graphics.enable = true;
