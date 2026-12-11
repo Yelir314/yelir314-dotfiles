@@ -6,13 +6,19 @@ config_hypr="$HOME/.config/hypr"
 #Hyprland path
 hypr_path="$PWD/hyprland"
 
-ln -sf "$hypr_path/hyprland.lua" "$config_hypr/hyprland.lua" #Hyprland config
+#Hyprland config
+ln -sf "$hypr_path/hyprland.lua" "$config_hypr/hyprland.lua"
 echo "Symlink to hyprland.lua has been successfully created!"
 
-ln -sf "$hypr_path/noctalia.lua" "$config_hypr/noctalia.lua" #Color sheet
+#Noctalia color pallette config
+ln -sf "$hypr_path/noctalia.lua" "$config_hypr/noctalia.lua"
 echo "Symlink to noctalia color sheet has been successfully created!" 
 
 #Hyprland icons
 mkdir "$HOME/.local/share/icons"
 tar -zxvf "$hypr_path/Nordzy-hyprcursors.tar.gz" -C "$HOME/.local/share/icons"
 echo "Icon pack applied! Reboot to apply!"
+
+#Noctalia customization settings
+cp "$PWD/hyprland/noctalia-config.toml" "$HOME/.config/noctalia/"
+echo "Noctalia configuration has been moved!  Make sure to update every time you modify stuff!"
