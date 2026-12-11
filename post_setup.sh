@@ -15,6 +15,10 @@ fi
 ln -sf "$hypr_path/hyprland.lua" "$config_hypr/hyprland.lua"
 echo "Symlink to hyprland.lua has been successfully created!"
 
+#Hyprland config - keybinds
+ln -sf "$hypr_path/bind_hyprland.lua" "$config_hypr/bind_hyprland.lua"
+echo "Symlink to bind_hyprland.lua has been successfully created!"
+
 #Noctalia color pallette config
 ln -sf "$hypr_path/noctalia.lua" "$config_hypr/noctalia.lua"
 echo "Symlink to noctalia color sheet has been successfully created!" 
