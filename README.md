@@ -1,30 +1,37 @@
-# Dotfiles for NixOS
+# Dotfiles for Personal Nix OS Setup
 
-This repository hosts my personal dotfiles for my NixOS setup.  This allows my entire system to be restored at any point in the future in case of catastrophe.
----
 # 1. Instructions
 
-## To Setup (MODIFY DECEMBER 11th)
-1. Install Nix OS on target computer (my case would be desktop)
-2. In the /etc/nixos/configuration.nix, add Git and enable it with ``programs.enable.git = true``
+## To Setup
+1. Install Nix OS on target computer
+2. Navigate to ``/etc/nixos/configuration.nix``, add ``git`` to environment packages, and enable it with ``programs.enable.git = true``
 3. Go to ``$HOME`` and run ``git clone https://github.com/Yelir314/yelir314-dotfiles``
-4. Change to that directory, and run ``sudo chmod u+x ./setup.sh``
-5. Run setup.sh as root and as non-root
-6. Finally, run ``sudo nixos-rebuild switch`` and reboot
-7. Congrats, you have setup the system!
+4. ``cd yelir314-dotfiles``, and run ``sudo ./setup.sh``
+5. Run ``./post_setup.sh`` as user
+6. Reboot, and volia!  System is ready to go!
 
 ## To Contribute
 1. Run ``ssh-keygen`` to create SSH key
 2. Run ``cat {insert file name}`` which ``ssh-keygen`` generated
 3. Go to Github, and add the key to it under Settings -> Add SSH/GPG Key
 4. Congrats, you can now commit to the repository for yourself!
+
+## Things to Manually Configure
+- [ ] Github credentials - no support natively in Nix OS without Home Manager
+    - ``git config --global user.name <enter name>`` & ``git config --global user.email <enter email>``
+- [ ] Uncomment in ``configuration.nix`` and ``graphics.nix`` necessary configurations for GPUs/applications
 ---
 # 2. Stack
-- **Shell**: Noctalia
-- **Browser**: Firefox
-- **Terminal**: kitty
-- **Window Manager**: Hyprland
-- **Greeter**: tuigreet
+- **Window Manager**: Hyprland - love tiling window managers
+- **Login manager**: tuigreet - simple, yet effective.  Also has built-in Matrix mode!
+- **Desktop Shell**: Noctalia - includes everything that I would want, and works seamless.  Previously tried doing it myself, and ended up making a mess.  This minimizes all of that.
+- **Browser**: Firefox - love the fox
+- **Terminal**: ghostty - did it for the logo
 ---
-# 3. AI Disclosure
-The philosophy behind this was to use tools and skills that weren't vibe-coded/AI coded.  AI was used to find answers to my questions and troubleshoot problems, but everything here is written by me.  Basically: I treated AI as an enhanced search engine, and didn't get it to write my configs.  If I don't know what my configurations do, then I am in the dark if bad things start happening or if I have to troubleshoot problems myself 😉. 
+# 3. Showcase
+<img width="809" height="392" alt="image" src="https://github.com/user-attachments/assets/e2e6ebcc-e167-400a-9d65-72733533363f" />
+<img width="892" height="424" alt="image" src="https://github.com/user-attachments/assets/01e723cf-f6a9-40fd-8d8b-62dd7072112b" />
+
+---
+# 4. AI Disclosure
+The philosophy behind this was to use tools and skills that weren't vibe-coded/AI coded to teach myself about declarative, immutable atomic systems like Nix OS.  AI was used to find answers to my questions and troubleshoot problems, but everything here is written by me.  Basically: I treated AI as an enhanced search engine and didn't use it to write entire configuration files/documentation. 
