@@ -10,6 +10,7 @@
      greetd
      thunar
      rofi
+     fastfetch
 
      #Version control
      git
