@@ -17,8 +17,6 @@
 4. Congrats, you can now commit to the repository for yourself!
 
 ## Things to Manually Configure
-- [ ] Github credentials - no support natively in Nix OS without Home Manager
-    - ``git config --global user.name <enter name>`` & ``git config --global user.email <enter email>``
 - [ ] Uncomment in ``configuration.nix`` and ``graphics.nix`` necessary configurations for GPUs/applications
 ---
 # 2. Stack

@@ -21,7 +21,7 @@ chmod 777 "post_setup.sh"
 nix-channel --add "https://nixos.org/channels/nixos-26.11" nixos
 nixos-rebuild switch --upgrade
 
-echo "Run the symlink_setup.sh setup script after this to set defaults!"
+echo "Run the post_setup.sh setup script after this to set defaults!"
 
 
 

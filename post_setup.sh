@@ -35,3 +35,11 @@ echo "Icon pack applied! Reboot to apply!"
 #Noctalia customization settings
 cp "$PWD/hyprland/noctalia-config.toml" "$HOME/.config/noctalia/"
 echo "Noctalia configuration has been moved!  Make sure to update every time you modify the config!"
+
+#Git credentials getting set up
+read -r -p "Enter Git name you want to use: " git_user
+git config --global user.name "$git_user"
+read -r -p "Enter Git email you want to use: " git_email
+git config --global user.email "$git_email"
+
+echo "Git credentials have been setup"
