@@ -19,6 +19,7 @@ hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(fileManager))
 hl.bind(mainMod .. " + R", hl.dsp.exec_cmd(ipc .. "panel-toggle launcher"))
 hl.bind(mainMod .. "+" .. shift .. " + C", hl.dsp.exec_cmd(ipc .. "panel-toggle control-center"))
 hl.bind(mainMod .. " + L", hl.dsp.exec_cmd(ipc .. "session logout"))
+hl.bind(mainMod .. "+" .. shift .. " + S", hl.dsp.exec_cmd(ipc .. "screenshot-region"))
 
 --Browser: Firefox    
 hl.bind(mainMod .. " + B", hl.dsp.exec_cmd("firefox"))
