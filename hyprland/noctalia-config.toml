@@ -1,9 +1,15 @@
 [audio]
+colorize_icons = true
 sound_volume = 0.50999998860061169
 
 [bar.default]
+auto_hide_reserve_space = true
 background_opacity = 0.4999999888241291
+end = [ "media", "tray", "notifications", "network", "bluetooth", "volume", "brightness", "battery", "session" ]
 smart_auto_hide = true
+
+[bluetooth]
+connection_notifications = true
 
 [control_center]
 hidden_tabs = [ "monitor", "power", "notifications", "screen-time" ]
@@ -26,7 +32,45 @@ enabled = false
 [lockscreen_widgets]
 enabled = false
 schema_version = 2
+widget_order = [ "lockscreen-login-box@DP-1" ]
 
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@DP-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 1280.0
+    cy = 1258.0
+    output = "DP-1"
+    placement_height = 1440.0
+    placement_width = 2560.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@DP-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+[notification]
+history_retention_hours = 1
+
+[shell.animation]
+speed = 1.7500000260770321
 
 [[shell.session.actions]]
 action = "lock"
@@ -63,6 +107,9 @@ enabled = true
 shortcut = "3"
 variant = "destructive"
 
+[shell.shadow]
+alpha = 0.4999999888241291
+
 [shell.window_switcher]
 style = "grid"
 
@@ -74,11 +121,11 @@ source = "wallpaper"
 wallpaper_scheme = "m3-content"
 
     [theme.templates]
-    builtin_ids = [ "hyprland" ]
+    builtin_ids = [ "ghostty", "hyprland" ]
     enable_community_templates = false
 
 [wallpaper]
-directory = "/home/yelir314/dotfiles/wallpaper"
+directory = "/home/yelir314/yelir314-dotfiles/wallpaper"
 fill_mode = "stretch"
 
     [wallpaper.automation]
@@ -86,10 +133,13 @@ fill_mode = "stretch"
     interval_seconds = 120
 
     [wallpaper.default]
-    path = "/home/yelir314/dotfiles/wallpaper/wall2.jpg"
+    path = "/home/yelir314/yelir314-dotfiles/wallpaper/wall2.jpg"
 
     [wallpaper.last]
-    path = "/home/yelir314/dotfiles/wallpaper/wall2.jpg"
+    path = "/home/yelir314/yelir314-dotfiles/wallpaper/wall2.jpg"
+
+    [wallpaper.monitors.DP-1]
+    path = "/home/yelir314/yelir314-dotfiles/wallpaper/wall2.jpg"
 
     [wallpaper.monitors.Virtual-1]
     path = "/home/yelir314/dotfiles/wallpaper/wall2.jpg"
