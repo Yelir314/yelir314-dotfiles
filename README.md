@@ -12,7 +12,7 @@
 
 ## To Contribute
 1. Run ``ssh-keygen`` to create SSH key
-2. Run ``cat {insert file name}`` which ``ssh-keygen`` generated
+2. Run ``cat .ssh/id_ed25519.pub`` which ``ssh-keygen`` generated
 3. Go to Github, and add the key to it under Settings -> Add SSH/GPG Key
 4. Congrats, you can now commit to the repository for yourself!
 

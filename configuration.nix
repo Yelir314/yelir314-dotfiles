@@ -16,7 +16,7 @@
       ./nixos/packages.nix
 
       #Uncomment this when on actual system and have steam uncommented in packages.nix
-      #./nixos/steam.nix 
+      ./nixos/steam.nix 
     ];
 
   # Use the systemd-boot EFI boot loader.

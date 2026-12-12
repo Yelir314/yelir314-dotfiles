@@ -19,6 +19,10 @@ echo "Symlink to hyprland.lua has been successfully created!"
 ln -sf "$hypr_path/bind_hyprland.lua" "$config_hypr/bind_hyprland.lua"
 echo "Symlink to bind_hyprland.lua has been successfully created!"
 
+#Hyprland config - animations
+ln -sf "$hypr_path/animation_hyprland.lua" "$config_hypr/animation_hyprland.lua"
+echo "Symlink to animation_hyprland.lua has been successfully created!"
+
 #Noctalia color pallette config
 ln -sf "$hypr_path/noctalia.lua" "$config_hypr/noctalia.lua"
 echo "Symlink to noctalia color sheet has been successfully created!" 

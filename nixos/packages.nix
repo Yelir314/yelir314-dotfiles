@@ -17,12 +17,11 @@
      #General software
      firefox
      vscodium
-    # steam
-    # heroic
+     steam
+     heroic
    ];
 
    programs = {
-    noctalia.enable = true;
     git.enable = true;
     firefox.enable = true;
     
