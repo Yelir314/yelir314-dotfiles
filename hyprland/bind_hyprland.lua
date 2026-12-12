@@ -5,7 +5,7 @@ local shift = "SHIFT"
 --Default applications
 
 local terminal    = "ghostty"
-local fileManager = "thunar"
+local fileManager = "nemo"
 
 -- Using noctalia ipc related functions instead of bootstrapping shit
 local ipc        = "noctalia msg "

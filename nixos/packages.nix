@@ -8,7 +8,7 @@
      ghostty
      noctalia
      greetd
-     thunar
+     nemo
      fastfetch
 
      #Version control
@@ -24,12 +24,6 @@
    programs = {
     git.enable = true;
     firefox.enable = true;
-    
-    thunar.enable = true;
-    thunar.plugins = with pkgs; [
-        thunar-volman
-
-    ];
    };
 
 }
