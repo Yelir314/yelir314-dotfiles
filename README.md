@@ -18,6 +18,7 @@
 
 ## Things to Manually Configure
 - [ ] Uncomment in ``configuration.nix`` and ``graphics.nix`` necessary configurations for GPUs/applications
+- [ ] Setup game drive for Steam using ``fdisk`` and adding the entry in the ``hardware-configuration.nix`` by using ``blkid`` and ``/dev/by-uuid/{uuid}``
 ---
 # 2. Stack
 - **Window Manager**: Hyprland - love tiling window managers
