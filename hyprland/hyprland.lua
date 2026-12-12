@@ -25,6 +25,7 @@ hl.monitor({
 
 hl.on("hyprland.start", function () 
      hl.exec_cmd("noctalia")
+     hl.exec_cmd("hypridle")
 end)
 
 -- Hypercursor configuration
@@ -47,7 +48,7 @@ hl.config({
         col = {active_border = noctalia.colors.secondary,inactive_border = noctalia.colors.primary },
 
         -- Set to true to enable resizing windows by clicking and dragging on borders and gaps
-        resize_on_border = false,
+        resize_on_border = true,
 
         -- Please see https://wiki.hypr.land/configuring/extra/tearing/ before you turn this on
         allow_tearing = false,
@@ -60,7 +61,7 @@ hl.config({
         rounding_power = 2,
 
         -- Change transparency of focused and unfocused windows
-        active_opacity   = 1.0,
+        active_opacity   = 0.95,
         inactive_opacity = 1.0,
 
         shadow = {

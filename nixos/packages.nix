@@ -10,6 +10,7 @@
      greetd
      nemo
      fastfetch
+     hypridle
 
      #Version control
      git
@@ -25,5 +26,6 @@
     git.enable = true;
     firefox.enable = true;
    };
+   services.hypridle.enable = true;
 
 }

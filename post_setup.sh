@@ -23,6 +23,10 @@ echo "Symlink to bind_hyprland.lua has been successfully created!"
 ln -sf "$hypr_path/animation_hyprland.lua" "$config_hypr/animation_hyprland.lua"
 echo "Symlink to animation_hyprland.lua has been successfully created!"
 
+#Hyprland config - hypridle
+ln -sf "$hypr_path/hypridle.conf" "$config_hypr/hypridle.conf"
+echo "Symlink to hypridle.conf has been successfully created!"
+
 #Noctalia color pallette config
 ln -sf "$hypr_path/noctalia.lua" "$config_hypr/noctalia.lua"
 echo "Symlink to noctalia color sheet has been successfully created!" 
@@ -42,4 +46,4 @@ git config --global user.name "$git_user"
 read -r -p "Enter Git email you want to use: " git_email
 git config --global user.email "$git_email"
 
-echo "Git credentials have been setup"
+echo "Git credentials have been setup.  You can contribute now!"
