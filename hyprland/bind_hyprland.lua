@@ -9,6 +9,7 @@ local fileManager = "nemo"
 
 -- Using noctalia ipc related functions instead of bootstrapping shit
 local ipc        = "noctalia msg "
+local browser = "brave"
 
 
 hl.bind(mainMod .. " + Q", hl.dsp.exec_cmd(terminal))
@@ -22,7 +23,7 @@ hl.bind(mainMod .. " + L", hl.dsp.exec_cmd(ipc .. "session logout"))
 hl.bind(mainMod .. "+" .. shift .. " + S", hl.dsp.exec_cmd(ipc .. "screenshot-region"))
 
 --Browser: Firefox    
-hl.bind(mainMod .. " + B", hl.dsp.exec_cmd("firefox"))
+hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(browser))
 
 -- Text editor: VSCodium
 hl.bind(mainMod .. " + T", hl.dsp.exec_cmd("codium"))
