@@ -90,6 +90,15 @@ hl.config({
     },
 })
 
+-- Gets rid of the pop-up messages
+hl.config({
+
+        ecosystem = {
+            no_donation_nag = true,
+            no_update_news = true,
+        },
+})
+
 -- See https://wiki.hypr.land/configuring/layouts/master-layout/ for more
 hl.config({
     master = {
@@ -193,6 +202,15 @@ hl.window_rule({
 
     no_focus = true,
 })
+hl.window_rule ({
+        -- This should fix using the controller with Steam - test later on at home system and get rid of this message once verified.  Thanks to https://github.com/omacom/omarchy/discussions/11271...probably Clauded, but it makes sense
+        name = "fix-controller-idler",
+        match = {
+            class = "^steam_app_.$",       
+        },
+        
+        idle_inhibit = "fullscreen",
+    })
 
 -- Layer rules also return a handle.
 -- local overlayLayerRule = hl.layer_rule({
