@@ -10,13 +10,14 @@ require("animation_hyprland")
 ------------------
 ---- MONITORS ----
 ------------------
-
+local preferred_monitor = "DP-1"
 -- See https://wiki.hypr.land/configuring/core/monitors/
 hl.monitor({
-    output   = "",
+    output   = preferred_monitor,
     mode     = "preferred",
     position = "auto",
     scale    = "1",
+    
 })
 
 -------------------
