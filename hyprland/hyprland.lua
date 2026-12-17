@@ -207,7 +207,7 @@ hl.window_rule ({
         -- This should fix using the controller with Steam - test later on at home system and get rid of this message once verified.  Thanks to https://github.com/omacom/omarchy/pull/9667...probably Clauded, but it makes sense
         name = "fix-controller-idler",
         match = {
-            class = "^steam_app_.\d+$",       
+            class = "^steam_app_.*$",       
         },
         
         idle_inhibit = "focus",
