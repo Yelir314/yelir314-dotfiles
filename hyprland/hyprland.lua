@@ -210,7 +210,7 @@ hl.window_rule ({
             class = "^steam_app_.\d+$",       
         },
         
-        idle_inhibit = "fullscreen",
+        idle_inhibit = "focus",
     })
 
 -- Layer rules also return a handle.
