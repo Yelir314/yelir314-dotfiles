@@ -33,7 +33,7 @@ end)
 hl.env("HYPRCURSOR_THEME", "Nordzy-hyprcursors")
 hl.env("HYPRCURSOR_SIZE", "24")
 
--- Add this command when at home: hl.env("MOZ_WAKE_LOCK_TYPE", "WaylandIdleInhibit") and re-enable firefox for testing purposes...I like Firefox better than Brave.
+-- Add this command when at home: hl.env("MOZ_WAKE_LOCK_TYPE", "WaylandIdleInhibit") and re-enable firefox for testing purposes...I like Firefox better than Brave.  Thank you AI slope Omarchy for making Cluade/people figure out your shit ass system!!
 hl.env("MOZ_WAKE_LOCK_TYPE", "WaylandIdleInhibit")
 
 -----------------------
