@@ -17,16 +17,16 @@
      git
      
      #General software
-     #firefox
+     firefox
      vscodium
      steam
      heroic
-     brave
+     #brave
    ];
 
    programs = {
     git.enable = true;
-    #firefox.enable = true; BUG: inhibitor is not working as of writing this.  See the bug here: https://github.com/hyprwm/hypridle/issues/197
+    firefox.enable = true; 
    };
    services.hypridle.enable = true;
 

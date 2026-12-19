@@ -9,7 +9,7 @@ local fileManager = "nemo"
 
 -- Using noctalia ipc related functions instead of bootstrapping shit
 local ipc        = "noctalia msg "
-local browser = "brave"
+local browser = "firefox"
 
 
 hl.bind(mainMod .. " + Q", hl.dsp.exec_cmd(terminal))
