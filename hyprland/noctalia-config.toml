@@ -1,6 +1,6 @@
 [audio]
 colorize_icons = true
-sound_volume = 0.50999998860061169
+sound_volume = 0.5099999886006117
 
 [bar.default]
 auto_hide_reserve_space = true
@@ -23,6 +23,9 @@ hidden_tabs = [ "monitor", "power", "notifications", "screen-time" ]
 [desktop_widgets]
 enabled = false
 
+[idle]
+pre_action_fade_seconds = 0
+
 [location]
 auto_locate = true
 
@@ -32,7 +35,7 @@ enabled = false
 [lockscreen_widgets]
 enabled = false
 schema_version = 2
-widget_order = [ "lockscreen-login-box@DP-1" ]
+widget_order = [ "lockscreen-login-box@DP-1", "lockscreen-login-box@FALLBACK" ]
 
     [lockscreen_widgets.grid]
     cell_size = 16
@@ -62,6 +65,37 @@ widget_order = [ "lockscreen-login-box@DP-1" ]
         show_keyboard_layout = true
         show_login_button = true
         show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@FALLBACK"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 898.0
+    output = "FALLBACK"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@FALLBACK".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
         show_session_buttons = true
         show_unlock_hint = true
         show_weather = true
@@ -70,27 +104,13 @@ widget_order = [ "lockscreen-login-box@DP-1" ]
 history_retention_hours = 1
 
 [shell.animation]
-speed = 1.7500000260770321
-
-[[shell.session.actions]]
-action = "lock"
-countdown_seconds = 0.0
-enabled = false
-shortcut = "1"
-variant = "default"
+speed = 1.750000026077032
 
 [[shell.session.actions]]
 action = "logout"
 countdown_seconds = 0.0
 enabled = true
 shortcut = "1"
-variant = "default"
-
-[[shell.session.actions]]
-action = "lock_and_suspend"
-countdown_seconds = 0.0
-enabled = false
-shortcut = "3"
 variant = "default"
 
 [[shell.session.actions]]
