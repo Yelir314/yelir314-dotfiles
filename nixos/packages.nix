@@ -11,6 +11,7 @@
      nemo
      fastfetch
      hypridle
+     docker
     
 
      #Version control
@@ -29,5 +30,6 @@
     firefox.enable = true; 
    };
    services.hypridle.enable = true;
+   virtualisation.docker.rootless.enable = true;
 
 }
